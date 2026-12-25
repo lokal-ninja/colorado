@@ -1,6 +1,6 @@
 ---
 title: Wellington
 url: /wellington/
-latitude: 40.701
-longitude: -105.001
+latitude: 40.704
+longitude: -105.013
 ---
